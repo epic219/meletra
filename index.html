@@ -3213,7 +3213,7 @@ return'<h2 class="wh">Which years do you want to track?</h2><p class="hint">Pick
 if(step===2){var multi=ys.length>1,dg=D.diff&&multi;
 return'<h2 class="wh">How is your school year split?</h2>'+(multi?tog("wDiff",D.diff,"Different years have different numbers of terms",D.diff?"Set the number of terms for each year below":"Turn on if, say, Year 11 has 3 terms but Year 10 has 4"):'')+
 (dg?'<div class="wtby">'+ys.map(function(y){return'<div class="wopt"><span>Year '+y+(y===lv?' <em class="wnow">Now</em>':'')+'</span>'+seg("wtb"+y,[[2,"2 terms"],[3,"3 terms"],[4,"4 terms"]],nt(y))+'</div>'}).join("")+'</div>':'<div class="wopt"><span>Terms in a year</span>'+seg("wnt",[[2,"2 terms"],[3,"3 terms"],[4,"4 terms"]],D.nterms)+'</div>')+
-'<div class="wopt"><span>Which term is '+(multi?'Year '+lv:'it')+' in now?</span>'+seg("wt",tlist(lv).map(function(t){return[t,"Term "+t]}),D.tm)+'</div>'+
+'<div class="wopt"><span>What term are you in now?</span>'+seg("wt",tlist(lv).map(function(t){return[t,"Term "+t]}),D.tm)+'</div>'+
 '<div class="wopt"><span>'+(D.wdiff?'Weeks in most terms':'Weeks in a term')+'</span>'+seg("wwk",[[8,"8"],[9,"9"],[10,"10"],[11,"11"],[12,"12"]],D.weeks)+'</div>'+
 tog("wWD",D.wdiff,"Some terms are longer or shorter",D.wdiff?'Tap − or + to set each term\'s length':'Turn on if, say, Term 4 is only 8 weeks')+(D.wdiff?wgrid():'')+
 tog("wAB",D.ab,"My school has Week A and Week B",D.ab?'Weeks are labelled 1A, 2B, 3A, 4B…':'Weeks are numbered 1, 2, 3, 4…')}
