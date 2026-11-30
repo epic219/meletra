@@ -1,7 +1,7 @@
 /* Meletra service worker: makes the app installable, works offline,
    and gives the installed app an icon that matches your theme.
    Bump VERSION whenever you upload a new index.html so everyone gets the update. */
-const VERSION = 'meletra-v11';
+const VERSION = 'meletra-v14';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
 const THEMES = ['notebook','matcha','ocean','rose','mono','dawn','lagoon','citrus','sky','blossom',
