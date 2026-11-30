@@ -1856,6 +1856,66 @@ html[data-motion=calm] :is(.fdfire,.fdflag,.nowtag::after){animation:none!import
 @keyframes nxChip{from{opacity:0;transform:translateY(4px) scale(.9)}}
 @keyframes nxFade{from{opacity:0;transform:translateY(4px)}}
 @keyframes nxPress{40%{transform:scale(.95)}}
+
+/* ==== setup v16: cosy, synced walkthrough ==== */
+.wsteps .wsd{display:flex;flex-direction:column;align-items:center;gap:4px;flex:1;color:var(--mute);font:500 11px var(--sans);background:none;border:0;padding:0;cursor:default}
+.wsteps .wsd[data-wgo]{cursor:pointer}
+.wsteps .wsd[data-wgo]:hover i{transform:scale(1.12)}
+.wsteps .wsd[data-wgo]:hover small{color:var(--ink)}
+.wsteps .wsd:disabled{opacity:.75}
+.wrecap{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 0;padding:8px 10px;border-radius:14px;background:#faf7f2;border:1px dashed #e8e0d2;min-height:38px}
+.wrecap[hidden]{display:none}
+.wrl{font:700 10px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#a0937e;margin-right:2px}
+.wrc{display:inline-flex;align-items:center;gap:5px;border:1px solid #ece4d6;background:#fff;color:#3a3530;border-radius:999px;padding:4px 10px;font:500 12px var(--sans);cursor:pointer;transition:border-color .15s,transform .2s var(--spring),box-shadow .15s;animation:wChip .35s var(--spring) both}
+.wrc:hover{border-color:var(--acc);transform:translateY(-1px);box-shadow:0 3px 8px rgba(60,40,10,.08)}
+.wrc span{font-size:12px}
+@keyframes wChip{from{opacity:0;transform:scale(.85)}}
+.wkick{display:flex;align-items:center;gap:8px;font:600 12px var(--sans);color:#a0937e;margin:0 0 10px;letter-spacing:.02em}
+.wki{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;font-size:18px;background:color-mix(in srgb,var(--acc) 12%,#fff);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--acc) 20%,#fff)}
+@media (prefers-reduced-motion:no-preference){.wbody.fwd .wki,.wbody.back .wki{animation:wWig .7s var(--spring) .15s both}}
+@keyframes wWig{0%{transform:scale(.6) rotate(-12deg)}60%{transform:scale(1.08) rotate(6deg)}100%{transform:none}}
+.wcard{margin:14px 0 4px;padding:14px 16px;border:1px solid #ece6dc;border-radius:16px;background:#fffdf9}
+.wcl{display:block;font:600 14px var(--sans);color:#2b2722;margin:0 0 10px}
+.wcard .seg{flex-wrap:wrap}
+.wcard .wtoggle{margin:12px 0 0;background:#fff}
+.wcard .wtby .wopt:first-child{margin-top:0}
+.wtip{margin:12px 0 0;padding:10px 14px;border-radius:12px;background:#f7f3ec;color:#5a5246;font-size:13.5px}
+.wybar{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
+.wybar button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:8px 14px;border:1.5px solid #e8e2d8;border-radius:14px;background:#fff;color:#1d1d24;font:inherit;cursor:pointer;transition:border-color .15s,background .15s,transform .2s var(--spring)}
+.wybar button:hover{transform:translateY(-1px)}
+.wybar button b{font-size:14px;display:flex;align-items:center;gap:6px}
+.wybar button em{font-style:normal;font-size:9px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--acc);color:#fff;border-radius:99px;padding:2px 6px}
+.wybar button small{font-size:11.5px;color:#8a8a96}
+.wybar button small.bad{color:#b0442e;font-weight:600}
+.wybar button small.good{color:#3f8a4a;font-weight:600}
+.wybar button[aria-selected=true]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 8%,#fff);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 12%,transparent)}
+.wmost{background:#fffdf9;border:1px solid #ece6dc;border-radius:14px;padding:10px 14px}
+.wunit{font-weight:500;color:#8a8a96;font-size:13px}
+.wmost .seg{margin-left:auto}
+.wterms2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 4px}
+.wterm2{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border:1.5px solid #ece6dc;border-radius:16px;background:#fff;transition:border-color .2s,background .2s,box-shadow .2s}
+.wterm2.set{border-color:#d9e8da}
+.wterm2.now{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 5%,#fff);box-shadow:0 6px 16px color-mix(in srgb,var(--acc) 10%,transparent)}
+.wt2h{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.wt2h b{font:600 16px var(--serif);color:#1d1d24}
+.wnowb{border:1px solid #e4ddd0;background:#fff;color:#8a7f6e;border-radius:999px;padding:3px 10px;font:600 11px var(--sans);cursor:pointer;transition:all .2s var(--spring)}
+.wnowb:hover{border-color:var(--acc);color:var(--acc-d)}
+.wnowb[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;letter-spacing:.06em;text-transform:uppercase;font-size:10px}
+.wt2w{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px;border-radius:12px;background:#f7f5f1}
+.wt2w.diff{background:color-mix(in srgb,var(--acc) 10%,#fff)}
+.wt2w button{width:30px;height:30px;border-radius:9px;border:0;background:#fff;color:#1d1d24;font:600 16px var(--sans);cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.08);transition:transform .15s var(--spring)}
+.wt2w button:active{transform:scale(.88)}
+.wt2w span{font-size:13px;color:#5a5246}
+.wt2w b{font-size:15px;color:#1d1d24;display:inline-block}
+.wt2w b.bump{animation:wwBump .3s var(--spring)}
+.wterm2 .wtr{font-size:12px;color:#8a8a96;line-height:1.35}
+.wterm2.set .wtr{color:#4b6b4f}
+.wnowcard .seg{margin-top:2px}
+.wsum li{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.wchg{flex:none;border:0;background:none;color:var(--acc-d);font:600 12.5px var(--sans);cursor:pointer;padding:4px 8px;border-radius:8px;opacity:.75;transition:opacity .15s,background .15s}
+.wchg:hover{opacity:1;background:color-mix(in srgb,var(--acc) 10%,#fff)}
+.wiz{max-width:680px}
+@media(max-width:600px){.wterms2{grid-template-columns:1fr}.wsteps small{display:none}.wrecap{gap:5px}.wrc{font-size:11.5px;padding:3px 8px}.wmost .seg{margin-left:0}}
 </style>
 </head>
 <body>
@@ -3306,7 +3366,7 @@ var named=slotDefs().filter(function(x){return x.name}).map(function(x){return{n
 var study=slotDefs().filter(function(x){return!x.name});
 var D={name:firstName()||"",years:lvls0.slice(),lv:py?py.level:(lvls0[0]||null),tm:py?S.pin.term:1,
 nterms:S.cfg?S.cfg.terms:4,tby:{},diff:false,weeks:S.cfg?S.cfg.weeks:10,wdiff:!!(S.cfg&&S.cfg.weeksBy&&Object.keys(S.cfg.weeksBy).length),wby:S.cfg&&S.cfg.weeksBy?JSON.parse(JSON.stringify(S.cfg.weeksBy)):{},ab:S.cfg?!!S.cfg.ab:!fresh,
-tstart:{},dLv:null,subsBy:{},subLv:null,
+tstart:{},fy:null,max:0,subsBy:{},
 periods:named.length&&!fresh?named:GENSLOTS.filter(function(x){return x.name}).map(function(x){return{name:x.name,start:x.start,end:x.end}}),
 showSchool:true,from:study.length&&!fresh?study[0].start:"16:00",to:study.length&&!fresh?study[study.length-1].end:"20:00",len:30,gap:10,
 week:true,theme:S.setupDone?UI().theme:"notebook",glass:null},step=0,dir=1;
@@ -3323,9 +3383,25 @@ function ts(l){return D.tstart[l]=D.tstart[l]||{}}
 function subsOf(l){if(!D.subsBy[l])D.subsBy[l]=(S.subjects&&S.subjects[l]&&S.subjects[l].length&&!fresh?S.subjects[l]:GENSUBS).slice();return D.subsBy[l]}
 function dateGroups(){return D.diff&&D.years.length>1}
 function wkey(l,k){return(dateGroups()?l:"*")+"-"+k}
-function wk(l,k){if(!D.wdiff)return D.weeks;var v=D.wby[wkey(l,k)];return v||D.weeks}
-function wgrid(){var rows=dateGroups()?sorted().map(function(y){return{l:y,n:"Year "+y}}):[{l:sorted()[0]||D.lv,n:sorted().length>1?"Every year":"Each term"}];
-return'<div class="wwgrid"><div class="wwhead"><span>Weeks in each term</span><span>Highlighted = different from the rest</span></div>'+rows.map(function(r){return'<div class="wwrow"><span class="wwl">'+r.n+'</span><div class="wwcells">'+tlist(r.l).map(function(k){var key=wkey(r.l,k),v=wk(r.l,k);return'<div class="wwc'+(v!==D.weeks?' set':'')+'" data-wwc="'+key+'"><small>Term '+k+'</small><div class="wwst"><button type="button" data-wws="'+key+'|-1" aria-label="Shorter Term '+k+'">−</button><b data-wwv="'+key+'">'+v+'</b><button type="button" data-wws="'+key+'|1" aria-label="Longer Term '+k+'">+</button></div><small class="wwu">weeks</small></div>'}).join("")+'</div></div>'}).join("")+'</div>'}
+function wk(l,k){var v=dateGroups()?(D.wby[l+"-"+k]||D.wby["*-"+k]):(D.wby["*-"+k]||D.wby[D.lv+"-"+k]);return v||D.weeks}
+function anyWdiff(){return sorted().some(function(l){return tlist(l).some(function(k){return wk(l,k)!==D.weeks})})}
+/* one source of truth: keep every step's choices consistent with each other */
+function fix(){D.years=sorted();if(D.years.indexOf(D.lv)<0)D.lv=D.years[0]||null;if(D.fy==null||D.years.indexOf(D.fy)<0)D.fy=D.lv;if(D.lv&&D.tm>nt(D.lv))D.tm=nt(D.lv);if(!(D.tm>=1))D.tm=1;D.wdiff=anyWdiff()}
+function datesSet(l){return tlist(l).filter(function(k){return ts(l)[k]}).length}
+function yrsTxt(ys){if(!ys.length)return"No years yet";if(ys.length===1)return"Year "+ys[0];var run=ys.every(function(y,i){return!i||y===ys[i-1]+1});return"Years "+(run?ys[0]+"–"+ys[ys.length-1]:ys.join(", "))}
+function termsTxt(){return dateGroups()?sorted().map(function(y){return"Y"+y+": "+nt(y)}).join(" · ")+" terms":D.nterms+" terms a year"}
+/* the shared year switcher: the year you pick here stays picked on every step */
+function ybar(kind){var ys=sorted();if(ys.length<2)return"";return'<div class="wybar" role="tablist" aria-label="Which year you are editing">'+ys.map(function(y){var n=subsOf(y).length,meta=kind==="subs"?(n?n+" subject"+(n===1?"":"s"):"None yet"):datesSet(y)+" of "+nt(y)+" dates",bad=kind==="subs"&&!n,full=kind==="dates"&&datesSet(y)===nt(y);return'<button type="button" role="tab" data-wfy="'+y+'" aria-selected="'+(y===D.fy)+'"><b>Year '+y+(y===D.lv?' <em>Now</em>':'')+'</b><small class="'+(bad?'bad':full?'good':'')+'">'+(full?'✓ ':'')+meta+'</small></button>'}).join("")+'</div>'}
+/* "your planner so far": fills in as you go, every chip jumps back to its step */
+function recap(){if(step===0||step===steps.length-1)return"";var ys=sorted(),c=[];
+c.push([1,"🎒",yrsTxt(ys)]);if(D.lv&&step>=2)c.push([2,"📍","Now: Year "+D.lv+", Term "+D.tm]);else if(D.lv)c.push([1,"📍","Now: Year "+D.lv]);
+if(step>=3)c.push([2,"🗓️",termsTxt()+(D.ab?" · A/B":"")]);
+if(step>=4){var nd=0,tot=0;ys.forEach(function(y){nd+=datesSet(y);tot+=nt(y)});c.push([3,"📅",nd?nd+" of "+tot+" term dates":"No dates yet"])}
+if(step>=5){var ns=0;ys.forEach(function(y){ns+=subsOf(y).length});c.push([4,"📚",ns+" subjects"])}
+if(step>=6)c.push([5,"🔔",D.showSchool?goodPeriods().length+" school rows":"No school rows"]);
+if(step>=7)c.push([6,"🌙",studyRows().length+" study sessions"]);
+return'<span class="wrl">Your planner</span>'+c.map(function(x){return'<button type="button" class="wrc" data-wgo="'+x[0]+'" title="Change this"><span aria-hidden="true">'+x[1]+'</span>'+esc(x[2])+'</button>'}).join("")}
+function recapUp(){var r=o.querySelector("#wRecap");if(r){var h=recap();if(r.innerHTML!==h)r.innerHTML=h;r.hidden=!h}}
 var f2=function(n){return("0"+Math.floor(n/60)).slice(-2)+":"+("0"+n%60).slice(-2)};
 function studyRows(){var out=[],a=tmin(D.from),b=tmin(D.to);if(b>a)for(var t=a;t+D.len<=b&&out.length<40;t+=D.len+D.gap)out.push({start:f2(t),end:f2(t+D.len)});return out}
 function okRow(x){return x.name&&x.name.trim()&&x.start&&x.end&&tmin(x.end)>tmin(x.start)}
@@ -3337,63 +3413,75 @@ function seg(attr,items,cur){return'<div class="seg">'+items.map(function(it){re
 function tog(id,on,title,sub){return'<label class="wtoggle"><input type="checkbox" id="'+id+'"'+(on?' checked':'')+'><span class="wsw" aria-hidden="true"></span><span><b>'+title+'</b><small id="'+id+'Sub">'+sub+'</small></span></label>'}
 function slotsHtml(){var gs=genSlots();return gs.map(function(x){return'<span class="'+(x.name?(isBrk(x.name)?'sb':'sp'):'')+'">'+(x.name?esc(x.name)+' · ':'')+t12(x.start)+'–'+t12(x.end)+'</span>'}).join("")}
 function slotsCount(){return genSlots().length+' rows on your timetable · '+studyRows().length+' study session'+(studyRows().length===1?'':'s')+' a day'}
-function dateRowTxt(v,l,k){if(!v)return'Not set';var mo=snapMon(v),n=wk(l,k);return'Starts '+esc(dayLong(mo))+' · '+n+' weeks, ends '+esc(dayLong(addDays(mo,n*7-3)))}
+function dateRowTxt(v,l,k){if(!v)return'Pick any day in week 1';var mo=snapMon(v),n=wk(l,k);return'Starts '+esc(dayLong(mo))+' · '+n+' weeks, ends '+esc(dayLong(addDays(mo,n*7-3)))}
 function datePrev(){var l=D.lv,cur=ts(l)[D.tm],mo=cur?snapMon(cur):"",tw=mo?Math.floor((ymd(todayIso())-ymd(mo))/(7*864e5))+1:0;
 return mo?(tw>=1&&tw<=wk(D.lv,D.tm)+2?'<span>Today is in <b>week '+wlabD(tw)+'</b> of Term '+D.tm+'</span>':tw<1?'<span>Term '+D.tm+' hasn\'t started yet</span>':'<span>That date is more than '+wk(D.lv,D.tm)+' weeks ago. Check it\'s this term.</span>'):'<span class="mut">No date for Year '+l+', Term '+D.tm+' yet. You can skip this and add it later.</span>'}
 function body(){var lv=D.lv,ys=sorted();
 if(step===0)return'<div class="wico wlogo">'+K_LOGO(54,' draw')+'</div><h2 class="wh">'+(again?'Let\'s redo your setup':'Welcome to Meletra!')+'</h2><p class="hint">'+(again?'Change anything you like. Everything you\'ve already logged stays put.':'Let\'s set Meletra up for <b>your</b> school. A few quick questions about your years, terms, subjects and school day, then you\'re in. You can change anything later in Settings.')+'</p><label class="wl">What should we call you?<input id="wName" maxlength="40" value="'+esc(D.name)+'" placeholder="Your first name"></label>';
 if(step===1){var all=[];for(var i=1;i<=12;i++)all.push(i);
-return'<h2 class="wh">Which years do you want to track?</h2><p class="hint">Pick every year you want a planner for: just this year, or the ones coming up too. Each year gets its own timetable, guide and grades.</p><div class="wyrs">'+all.map(function(y){var on=D.years.indexOf(y)>=0;return'<button type="button" class="wyr'+(on?' on':'')+(y===lv&&on?' now':'')+'" data-wyr="'+y+'" aria-pressed="'+on+'"><small>Year</small><b>'+y+'</b>'+(y===lv&&on?'<em>Now</em>':'')+'</button>'}).join("")+'</div>'+
-(ys.length?'<h3 class="wh2">Which year are you in now?</h3><div class="seg wsegwrap">'+ys.map(function(y){return'<button type="button" data-wy="'+y+'" aria-pressed="'+(y===lv)+'">Year '+y+'</button>'}).join("")+'</div>':'<p class="wnote">Tap at least one year to continue.</p>')}
+return'<h2 class="wh">Which years do you want to track?</h2><p class="hint">Tap every year you want a planner for. Just this year is fine, or add the ones coming up. Each one gets its own timetable, tasks and grades.</p><div class="wyrs">'+all.map(function(y){var on=D.years.indexOf(y)>=0;return'<button type="button" class="wyr'+(on?' on':'')+(y===lv&&on?' now':'')+'" data-wyr="'+y+'" aria-pressed="'+on+'"><small>Year</small><b>'+y+'</b>'+(y===lv&&on?'<em>Now</em>':'')+'</button>'}).join("")+'</div>'+
+(ys.length>1?'<div class="wcard wnowcard"><span class="wcl">📍 Which one are you in right now?</span><div class="seg wsegwrap">'+ys.map(function(y){return'<button type="button" data-wy="'+y+'" aria-pressed="'+(y===lv)+'">Year '+y+'</button>'}).join("")+'</div></div>':ys.length?'<p class="wtip">📍 Year '+ys[0]+' is your current year. Add more any time.</p>':'<p class="wnote">Tap at least one year to continue.</p>')}
 if(step===2){var multi=ys.length>1,dg=D.diff&&multi;
-return'<h2 class="wh">How is your school year split?</h2>'+(multi?tog("wDiff",D.diff,"Different years have different numbers of terms",D.diff?"Set the number of terms for each year below":"Turn on if, say, Year 11 has 3 terms but Year 10 has 4"):'')+
-(dg?'<div class="wtby">'+ys.map(function(y){return'<div class="wopt"><span>Year '+y+(y===lv?' <em class="wnow">Now</em>':'')+'</span>'+seg("wtb"+y,[[2,"2 terms"],[3,"3 terms"],[4,"4 terms"]],nt(y))+'</div>'}).join("")+'</div>':'<div class="wopt"><span>Terms in a year</span>'+seg("wnt",[[2,"2 terms"],[3,"3 terms"],[4,"4 terms"]],D.nterms)+'</div>')+
-'<div class="wopt"><span>What term are you in now?</span>'+seg("wt",tlist(lv).map(function(t){return[t,"Term "+t]}),D.tm)+'</div>'+
-'<div class="wopt"><span>'+(D.wdiff?'Weeks in most terms':'Weeks in a term')+'</span>'+seg("wwk",[[8,"8"],[9,"9"],[10,"10"],[11,"11"],[12,"12"]],D.weeks)+'</div>'+
-tog("wWD",D.wdiff,"Some terms are longer or shorter",D.wdiff?'Tap − or + to set each term\'s length':'Turn on if, say, Term 4 is only 8 weeks')+(D.wdiff?wgrid():'')+
+return'<h2 class="wh">How is your school year split?</h2><p class="hint">Just the basics here. Start dates and term lengths come on the next step.</p>'+
+'<div class="wcard"><span class="wcl">How many terms in a year?</span>'+(dg?'<div class="wtby">'+ys.map(function(y){return'<div class="wopt"><span>Year '+y+(y===lv?' <em class="wnow">Now</em>':'')+'</span>'+seg("wtb"+y,[[2,"2"],[3,"3"],[4,"4"]],nt(y))+'</div>'}).join("")+'</div>':seg("wnt",[[2,"2 terms"],[3,"3 terms"],[4,"4 terms"]],D.nterms))+
+(multi?tog("wDiff",D.diff,"Not the same for every year",D.diff?"Set each year on its own above":"Say Year 11 has 3 terms but Year 10 has 4"):'')+'</div>'+
+'<div class="wcard"><span class="wcl">📍 Year '+lv+' is in which term right now?</span>'+seg("wt",tlist(lv).map(function(t){return[t,"Term "+t]}),D.tm)+'</div>'+
 tog("wAB",D.ab,"My school has Week A and Week B",D.ab?'Weeks are labelled 1A, 2B, 3A, 4B…':'Weeks are numbered 1, 2, 3, 4…')}
-if(step===3){var dg3=dateGroups();if(!D.dLv||ys.indexOf(D.dLv)<0)D.dLv=lv;var dl=dg3?D.dLv:lv;
-return'<h2 class="wh">When does each term start?</h2><p class="hint">Pick any day in week 1 of a term and every week after it is worked out for you. '+(dg3?'Years with the same number of terms share dates automatically. ':'These dates are used for all your years. ')+'Only the current term matters right now.</p>'+
-(dg3?'<div class="seg wsegwrap" style="margin-bottom:10px">'+ys.map(function(y){return'<button type="button" data-wdl="'+y+'" aria-pressed="'+(y===dl)+'">Year '+y+' · '+nt(y)+' terms</button>'}).join("")+'</div>':'')+
-'<div class="wterms">'+tlist(dl).map(function(t){var v=ts(dl)[t]||"",now=dl===lv&&t===D.tm;return'<label class="wterm'+(now?' now':'')+'"><span class="wtn">Term '+t+(now?'<em>Now</em>':'')+'</span><input type="date" data-wts="'+t+'" value="'+esc(v)+'" aria-label="Term '+t+' start"><span class="wtr">'+dateRowTxt(v,dl,t)+'</span></label>'}).join("")+'</div><div class="wprev" id="wDPrev">'+datePrev()+'</div>'}
-if(step===4){if(!D.subLv||ys.indexOf(D.subLv)<0)D.subLv=lv;var sl=D.subLv,list=subsOf(sl),others=ys.filter(function(y){return y!==sl&&subsOf(y).length});
-return'<h2 class="wh">Your subjects</h2><p class="hint">'+(ys.length>1?'Subjects often change between years, so set them for each one. ':'')+'We\'ve started you with a few common ones. Remove what you don\'t take and add the rest, named exactly how you like.</p>'+
-(ys.length>1?'<div class="wytabs">'+ys.map(function(y){var n=subsOf(y).length;return'<button type="button" data-wsl="'+y+'" aria-pressed="'+(y===sl)+'"><b>Year '+y+'</b><small class="'+(n?'':'bad')+'">'+(n?n+' subject'+(n===1?'':'s'):'None yet')+'</small></button>'}).join("")+'</div>':'')+
-'<div class="wsubs">'+list.map(function(x,i){return'<span class="wsub" style="--c:'+PAL[i%PAL.length][0]+';--ct:'+PAL[i%PAL.length][1]+'"><i class="dot" style="--c:'+PAL[i%PAL.length][0]+'"></i>'+esc(x)+'<button type="button" data-wrm="'+i+'" aria-label="Remove '+esc(x)+'">✕</button></span>'}).join("")+(list.length?'':'<span class="mut">No subjects for Year '+sl+' yet. Add the first one below.</span>')+'</div><div class="inl" style="margin-top:12px"><input id="wNew" maxlength="40" placeholder="Add a Year '+sl+' subject, like Music" style="flex:1 1 200px"><button type="button" class="btn soft" id="wAdd">＋ Add</button></div>'+
-(others.length?'<div class="wcopy"><span>Same as another year?</span>'+others.map(function(y){return'<button type="button" class="wt" data-wcp="'+y+'">Copy Year '+y+'</button>'}).join("")+'</div>':'')}
+if(step===3){var dg3=dateGroups(),dl=dg3?D.fy:lv;
+return'<h2 class="wh">When does each term start?</h2><p class="hint">Pick any day in week 1 and Meletra works out every week after it. No dates yet? Skip it, you can add them later in Settings.</p>'+
+(dg3?ybar("dates"):ys.length>1?'<p class="wtip">🔗 Shared by '+yrsTxt(ys)+', since they all have '+D.nterms+' terms.</p>':'')+
+'<div class="wopt wmost"><span>Most terms are</span>'+seg("wwk",[[8,"8"],[9,"9"],[10,"10"],[11,"11"],[12,"12"]],D.weeks)+'<span class="wunit">weeks</span></div>'+
+'<div class="wterms2">'+tlist(dl).map(function(t){var v=ts(dl)[t]||"",now=dl===lv&&t===D.tm,key=wkey(dl,t),n=wk(dl,t);return'<div class="wterm2'+(now?' now':'')+(v?' set':'')+'" data-term="'+t+'"><div class="wt2h"><b>Term '+t+'</b>'+(dl===lv?'<button type="button" class="wnowb" data-wnow="'+t+'" aria-pressed="'+now+'" title="'+(now?'You\'re in this term now':'Make this the current term')+'">'+(now?'Now':'Set as now')+'</button>':'')+'</div><input type="date" data-wts="'+t+'" value="'+esc(v)+'" aria-label="Term '+t+' starts"><div class="wt2w'+(n!==D.weeks?' diff':'')+'" data-wwc="'+key+'"><button type="button" data-wws="'+key+'|-1" aria-label="Shorter Term '+t+'">−</button><span><b data-wwv="'+key+'">'+n+'</b> weeks</span><button type="button" data-wws="'+key+'|1" aria-label="Longer Term '+t+'">+</button></div><span class="wtr">'+dateRowTxt(v,dl,t)+'</span></div>'}).join("")+'</div><div class="wprev" id="wDPrev">'+datePrev()+'</div>'}
+if(step===4){var sl=D.fy,list=subsOf(sl),others=ys.filter(function(y){return y!==sl&&subsOf(y).length});
+return'<h2 class="wh">Your subjects</h2><p class="hint">'+(ys.length>1?'Subjects change between years, so each year has its own list. ':'')+'We\'ve started you with a few common ones. Tap ✕ on anything you don\'t take and add the rest, named how you like.</p>'+
+ybar("subs")+
+'<div class="wcard"><div class="wsubs">'+list.map(function(x,i){return'<span class="wsub" style="--c:'+PAL[i%PAL.length][0]+';--ct:'+PAL[i%PAL.length][1]+'"><i class="dot" style="--c:'+PAL[i%PAL.length][0]+'"></i>'+esc(x)+'<button type="button" data-wrm="'+i+'" aria-label="Remove '+esc(x)+'">✕</button></span>'}).join("")+(list.length?'':'<span class="mut">No subjects for Year '+sl+' yet. Add the first one below.</span>')+'</div><div class="inl" style="margin-top:12px"><input id="wNew" maxlength="40" placeholder="Add a Year '+sl+' subject, like Music" style="flex:1 1 200px"><button type="button" class="btn soft" id="wAdd">＋ Add</button></div>'+
+(others.length?'<div class="wcopy"><span>Same as another year?</span>'+others.map(function(y){return'<button type="button" class="wt" data-wcp="'+y+'">Copy Year '+y+'</button>'}).join("")+'</div>':'')+'</div>'}
 if(step===5)return'<h2 class="wh">What does your school day look like?</h2><p class="hint">Add your periods and breaks with their times. They become the first rows of your timetable, so you can plan around school.</p>'+
 tog("wShow",D.showSchool,"Show school periods on my timetable",D.showSchool?'Turn off if you only want to plan study after school':'Only your study times will be on the timetable')+
 '<div id="wPerBox"'+(D.showSchool?'':' hidden')+'><div class="wpers" id="wPers">'+D.periods.map(perRow).join("")+'</div><div class="inl" style="margin-top:10px"><button type="button" class="wt add" id="wAddP">＋ Period</button><button type="button" class="wt add" id="wAddB">＋ Break</button><span class="hint" id="wPerN" style="margin:0 0 0 auto">'+perCount()+'</span></div></div>';
 if(step===6)return'<h2 class="wh">When do you study?</h2><p class="hint">Your after-school study sessions. Together with your school day, these are the rows of your timetable.</p><div class="wtimes"><label>Study from<input type="time" id="wFrom" value="'+D.from+'"></label><label>until<input type="time" id="wTo" value="'+D.to+'"></label></div><div class="wopt"><span>Session length</span>'+seg("wlen",[[25,"25 min"],[30,"30 min"],[45,"45 min"],[60,"60 min"]],D.len)+'</div><div class="wopt"><span>Break between</span>'+seg("wgap",[[0,"None"],[5,"5 min"],[10,"10 min"],[15,"15 min"]],D.gap)+'</div><div class="wslots" id="wSlots">'+slotsHtml()+'</div><p class="hint" id="wSlotN" style="margin:6px 0 0">'+slotsCount()+'</p>';
 if(step===7){var gt=THEMES[D.theme],gg=D.glass!=null?D.glass:gt.glass;return'<h2 class="wh">Make it yours</h2><p class="hint">Pick a look. Meletra changes behind this window as you choose. You can fine-tune everything later in Settings → Appearance.</p>'+THEME_GROUPS.map(function(G){return'<span class="wtg">'+G[0]+'</span><div class="wthemes">'+G[1].map(function(k){var t=THEMES[k];return'<button type="button" class="wth'+(k===D.theme?' on':'')+'" data-wth="'+k+'"><span class="wthp" style="background:'+bgCSS(t.bg,t)+'"><i style="background:'+(t.glass?(t.kind==="dark"?"rgba(255,255,255,.1)":"rgba(255,255,255,.55)"):t.v.paper)+';border-color:'+t.v.line+'"></i><em style="--lg-bg:'+t.lg[0]+';--lg-fg:'+t.lg[1]+';--lg-arc:'+t.lg[2]+';--lg-dot:'+t.lg[3]+'">'+K_LOGO(22,'')+'</em></span><b>'+t.n+'</b></button>'}).join("")+'</div>'}).join("")+'<div class="wopt"><span>Glass</span><div class="seg">'+[[0,"Off","Solid cards"],[35,"Subtle","Light frosted blur"],[75,"Liquid","See-through, catches the light"]].map(function(o){var lq=(D.gstyle||"liquid")==="liquid";return'<button type="button" data-wgl="'+o[0]+'" title="'+o[2]+'" aria-pressed="'+((o[0]===0&&!gg)||(o[0]===35&&gg>0&&!lq)||(o[0]===75&&gg>0&&lq))+'">'+o[1]+'</button>'}).join("")+'</div></div><p class="hint wglh">'+(!gg?"Solid cards, no glass.":(D.gstyle||"liquid")==="liquid"?"Liquid: see-through glass that bends the background and catches the light as you move.":"Subtle: a light frosted blur, mostly solid.")+'</p>'}
-var nd=0;ys.forEach(function(y){tlist(y).forEach(function(k){if(ts(y)[k])nd++})});var tsum=dateGroups()?ys.map(function(y){return'Year '+y+': '+nt(y)}).join(' · ')+' terms':D.nterms+' terms';
-return'<div class="wico ok">✓</div><h2 class="wh">You\'re all set'+(D.name?', '+esc(D.name):'')+'</h2><ul class="wsum"><li><b>'+(ys.length===1?'Year '+ys[0]:'Years '+ys.join(', '))+'</b>, with Year '+lv+' as now</li><li><b>'+tsum+'</b>'+(D.wdiff?' · term lengths set per term':' of '+D.weeks+' weeks')+' · Year '+lv+' is in <b>Term '+D.tm+'</b>'+(D.ab?' · Week A/B':'')+'</li><li>'+(nd?'<b>'+nd+' term start date'+(nd===1?'':'s')+'</b> set':'<b>No term dates</b> yet (add them in Settings)')+'</li><li>'+ys.map(function(y){return'<b>Year '+y+'</b>: '+subsOf(y).length+' subjects'}).join(' · ')+'</li><li><b>'+genSlots().length+' timetable rows</b>: '+(D.showSchool?goodPeriods().length+' school, ':'')+studyRows().length+' study</li><li><b>'+THEMES[D.theme].n+'</b> theme'+((D.glass!=null?D.glass:THEMES[D.theme].glass)>0?' with glass':'')+'</li></ul><label class="chk wchk"><input type="checkbox" id="wWeek"'+(D.week?' checked':'')+'> Make my first timetable week now</label>'}
+var nd=0;ys.forEach(function(y){tlist(y).forEach(function(k){if(ts(y)[k])nd++})});var tsum=dateGroups()?ys.map(function(y){return'Year '+y+': '+nt(y)+' terms'}).join(' · '):D.nterms+' terms';
+function li(g,h){return'<li><span>'+h+'</span><button type="button" class="wchg" data-wgo="'+g+'">Change</button></li>'}
+return'<div class="wico ok">✓</div><h2 class="wh">You\'re all set'+(D.name?', '+esc(D.name):'')+'</h2><p class="hint">Here\'s your planner. Tap Change on anything to fix it, or start planning.</p><ul class="wsum">'+
+li(1,'<b>'+yrsTxt(ys)+'</b>, and you\'re in <b>Year '+lv+'</b>')+
+li(2,'<b>'+tsum+'</b>'+(D.wdiff?' · some terms longer or shorter':' of '+D.weeks+' weeks')+' · now <b>Term '+D.tm+'</b>'+(D.ab?' · Week A/B':''))+
+li(3,nd?'<b>'+nd+' term start date'+(nd===1?'':'s')+'</b> set':'<b>No term dates</b> yet (add them later in Settings)')+
+li(4,ys.map(function(y){return'<b>Year '+y+'</b>: '+subsOf(y).length+' subjects'}).join(' · '))+
+li(5,'<b>'+genSlots().length+' timetable rows</b>: '+(D.showSchool?goodPeriods().length+' school, ':'')+studyRows().length+' study')+
+li(7,'<b>'+THEMES[D.theme].n+'</b> theme'+((D.glass!=null?D.glass:THEMES[D.theme].glass)>0?' with glass':''))+
+'</ul><label class="chk wchk"><input type="checkbox" id="wWeek"'+(D.week?' checked':'')+'> Make my first timetable week now</label>'}
 function perRow(p,i){return'<div class="wper'+(isBrk(p.name)?' brk':'')+(okRow(p)?'':' bad')+'" data-row="'+i+'"><input data-pn="'+i+'" value="'+esc(p.name)+'" maxlength="24" placeholder="Name" aria-label="Period name"><input type="time" data-ps="'+i+'" value="'+esc(p.start)+'" aria-label="Starts"><span class="wdash">to</span><input type="time" data-pe="'+i+'" value="'+esc(p.end)+'" aria-label="Ends"><button type="button" class="wx" data-prm="'+i+'" aria-label="Remove '+esc(p.name||'row')+'">✕</button></div>'}
 function perCount(){var g=goodPeriods().length,n=D.periods.length;return g===n?n+' row'+(n===1?'':'s')+' ready':(n-g)+' row'+(n-g===1?' needs':'s need')+' a name and an end time after the start'}
 function foot(){return(step>0?'<button type="button" class="btn ghost" id="wBack">← Back</button>':'<button type="button" class="btn ghost" id="wSkip">'+(again?'Cancel':'Skip setup')+'</button>')+(step===3&&!ts(D.lv)[D.tm]?'<button type="button" class="btn soft" id="wNext">Skip this step</button>':'<button type="button" class="btn" id="wNext">'+(step===steps.length-1?'Start using Meletra':'Next →')+'</button>')}
-function paint(){o.innerHTML='<div class="wiz" role="dialog" aria-modal="true" aria-label="Set up Meletra"><div class="wztop"><div class="wsteps">'+steps.map(function(s,i){return'<span class="'+(i<step?'done':i===step?'on':'')+'"><i>'+(i<step?'✓':i+1)+'</i><small>'+s+'</small></span>'}).join("")+'</div><div class="wprog"><i style="width:'+(step/(steps.length-1)*100)+'%"></i></div></div><div class="wbody '+(dir>0?'fwd':'back')+'">'+body()+'</div><div class="wfoot">'+foot()+'</div></div>';
-var f=step===0?o.querySelector("#wName"):null;if(f)setTimeout(function(){try{f.focus()}catch(e){}},250);rangeFill(o)}
+var ICO=["👋","🎒","🗓️","📅","📚","🔔","🌙","🎨","🎉"];
+function kick(){return step===0||step===steps.length-1?'':'<div class="wkick"><span class="wki" aria-hidden="true">'+ICO[step]+'</span>Step '+step+' of '+(steps.length-2)+'</div>'}
+function paint(){fix();D.max=Math.max(D.max,step);o.innerHTML='<div class="wiz" role="dialog" aria-modal="true" aria-label="Set up Meletra"><div class="wztop"><div class="wsteps">'+steps.map(function(s,i){var can=i!==step&&i<=D.max;return'<button type="button" class="wsd '+(i<step?'done':i===step?'on':'')+'"'+(can?' data-wgo="'+i+'" title="Go to '+s+'"':' disabled')+' aria-current="'+(i===step?'step':'false')+'"><i>'+(i<step?'✓':i+1)+'</i><small>'+s+'</small></button>'}).join("")+'</div><div class="wprog"><i style="width:'+(step/(steps.length-1)*100)+'%"></i></div><div class="wrecap" id="wRecap"></div></div><div class="wbody '+(dir>0?'fwd':'back')+'">'+kick()+body()+'</div><div class="wfoot">'+foot()+'</div></div>';
+recapUp();var f=step===0?o.querySelector("#wName"):null;if(f)setTimeout(function(){try{f.focus()}catch(e){}},250);rangeFill(o)}
 /* in-step updates: swap the step's content in place, with no entrance animation, keeping scroll and focus */
 function soft(){var wz=o.querySelector(".wiz"),wb=o.querySelector(".wbody");if(!wb){paint();return}
-var sy=wz?wz.scrollTop:0,ae=document.activeElement,sel=null;if(ae&&wb.contains(ae)){if(ae.id)sel="#"+ae.id;else{var at=["data-wyr","data-wy","data-wsl","data-wdl","data-wts"].filter(function(a){return ae.hasAttribute(a)})[0];if(at)sel="["+at+'="'+ae.getAttribute(at)+'"]'}}
-wb.className="wbody still";wb.innerHTML=body();var ft=o.querySelector(".wfoot");if(ft)ft.innerHTML=foot();if(wz)wz.scrollTop=sy;
+var sy=wz?wz.scrollTop:0,ae=document.activeElement,sel=null;if(ae&&wb.contains(ae)){if(ae.id)sel="#"+ae.id;else{var at=["data-wyr","data-wy","data-wfy","data-wts","data-wnow"].filter(function(a){return ae.hasAttribute(a)})[0];if(at)sel="["+at+'="'+ae.getAttribute(at)+'"]'}}
+fix();wb.className="wbody still";wb.innerHTML=kick()+body();recapUp();var ft=o.querySelector(".wfoot");if(ft)ft.innerHTML=foot();if(wz)wz.scrollTop=sy;
 if(sel){var n=wb.querySelector(sel);if(n)try{n.focus({preventScroll:true})}catch(e){}}rangeFill(o)}
 function read(){var x;if(x=o.querySelector("#wName"))D.name=x.value.trim();if(x=o.querySelector("#wFrom"))D.from=x.value||D.from;if(x=o.querySelector("#wTo"))D.to=x.value||D.to;if(x=o.querySelector("#wWeek"))D.week=x.checked;
-var dl=dateGroups()?(D.dLv||D.lv):D.lv;o.querySelectorAll("[data-wts]").forEach(function(i){setDate(dl,+i.dataset.wts,i.value)});
+var dl=dateGroups()?D.fy:D.lv;o.querySelectorAll("[data-wts]").forEach(function(i){setDate(dl,+i.dataset.wts,i.value)});
 o.querySelectorAll("[data-pn]").forEach(function(i){D.periods[+i.dataset.pn].name=i.value});o.querySelectorAll("[data-ps]").forEach(function(i){D.periods[+i.dataset.ps].start=i.value});o.querySelectorAll("[data-pe]").forEach(function(i){D.periods[+i.dataset.pe].end=i.value})}
 function setDate(l,k,v){if(!dateGroups()){sorted().forEach(function(y){ts(y)[k]=v});return}var old=ts(l)[k];ts(l)[k]=v;if(v&&v!==old)sorted().forEach(function(y){if(y!==l&&nt(y)===nt(l)&&!ts(y)[k])ts(y)[k]=v})}
 function go(d){read();
 if(d>0&&step===1&&(!D.years.length||D.years.indexOf(D.lv)<0)){shake(o.querySelector(".wyrs"));toast(D.years.length?"Tap which year you're in now":"Pick at least one year");return}
-if(d>0&&step===4){var empty=sorted().filter(function(y){return!subsOf(y).length})[0];if(empty){D.subLv=empty;soft();shake(o.querySelector("#wNew"));toast("Add at least one subject for Year "+empty);return}}
+if(d>0&&step===4){var empty=sorted().filter(function(y){return!subsOf(y).length})[0];if(empty){D.fy=empty;soft();shake(o.querySelector("#wNew"));toast("Add at least one subject for Year "+empty);return}}
 if(d>0&&step===5&&D.showSchool&&goodPeriods().length!==D.periods.length){shake(o.querySelector(".wper.bad")||o.querySelector(".wpers"));toast("Each row needs a name and an end time after its start");return}
 if(d>0&&step===6&&!genSlots().length){shake(o.querySelector(".wtimes"));toast("Pick a study time that fits at least one session");return}
-if(step===2&&D.tm>nt(D.lv))D.tm=nt(D.lv);
+fix();
 dir=d;step=Math.max(0,Math.min(steps.length-1,step+d));paint();var wb=o.querySelector(".wiz");if(wb)wb.scrollTop=0}
+function jump(t){if(t===step)return;if(t<step){read();dir=-1;step=t;paint();var w0=o.querySelector(".wiz");if(w0)w0.scrollTop=0;return}
+var guard=0;while(step<t&&guard++<12){var s0=step;go(1);if(step===s0)break}}
 function hasData(y){var any=false;y.items.forEach(function(it){var T=it.d&&it.d.t;if(T)Object.keys(T).forEach(function(k){var X=T[k];if(X&&((X.list&&X.list.length)||(X.weeks&&X.weeks.length)||(X.exams&&X.exams.length)))any=true})});return any}
 function finish(){read();var lvls=sorted();
 var tb=null;if(dateGroups()){tb={};lvls.forEach(function(l){tb[l]=nt(l)})}
 S.cfg={terms:dateGroups()?nt(D.lv):D.nterms,weeks:D.weeks,ab:D.ab};if(tb)S.cfg.termsBy=tb;
-if(D.wdiff){var wb={};lvls.forEach(function(l){tlist(l).forEach(function(k){var v=wk(l,k);if(v!==D.weeks)wb[wkey(l,k)]=v})});if(Object.keys(wb).length)S.cfg.weeksBy=wb}
+fix();if(D.wdiff){var wb={};lvls.forEach(function(l){tlist(l).forEach(function(k){var v=wk(l,k);if(v!==D.weeks)wb[wkey(l,k)]=v})});if(Object.keys(wb).length)S.cfg.weeksBy=wb}
 var keep=S.years.filter(function(y){return lvls.indexOf(y.level)>=0||hasData(y)}),have=keep.map(function(y){return y.level});
 lvls.forEach(function(l){if(have.indexOf(l)<0)keep.push(mkYear(l))});keep.sort(function(a,b){return a.level-b.level});S.years=keep;
 var y=S.years.filter(function(q){return q.level===D.lv})[0];S.profile=S.profile||{};if(D.name)S.profile.name=D.name;
@@ -3407,40 +3495,42 @@ function close(){o.classList.add("out");setTimeout(function(){o.remove()},350)}
 o.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var ds=b.dataset;
 if(b.id==="wNext"){if(step===steps.length-1)finish();else go(1);return}
 if(b.id==="wBack"){go(-1);return}
+if(ds.wgo!=null){jump(+ds.wgo);return}
 if(b.id==="wSkip"){if(!again){S.setupDone=true;save()}applyUI(UI(),true);close();return}
 read();
-if(ds.wyr){var yv=+ds.wyr,ix=D.years.indexOf(yv);if(ix>=0){D.years.splice(ix,1);if(D.lv===yv)D.lv=sorted()[0]||null}else{D.years.push(yv);if(!D.lv||D.years.length===1)D.lv=yv}soft();return}
-if(ds.wy){D.lv=+ds.wy;soft();return}
+if(ds.wyr){var yv=+ds.wyr,ix=D.years.indexOf(yv);if(ix>=0){D.years.splice(ix,1);if(D.lv===yv)D.lv=sorted()[0]||null}else{D.years.push(yv);if(!D.lv||D.years.length===1)D.lv=yv;if(D.diff&&!D.tby[yv])D.tby[yv]=D.nterms}soft();return}
+if(ds.wfy){D.fy=+ds.wfy;soft();var ni0=step===4&&o.querySelector("#wNew");if(ni0)try{ni0.focus({preventScroll:true})}catch(x){}return}
+if(ds.wnow){D.tm=+ds.wnow;soft();return}
+if(ds.wy){D.lv=+ds.wy;D.fy=D.lv;soft();return}
 if(ds.wnt){D.nterms=+ds.wnt;if(D.tm>D.nterms)D.tm=D.nterms;soft();return}
 var tbk=Object.keys(ds).filter(function(k){return/^wtb\d+$/.test(k)})[0];if(tbk){var L=+tbk.slice(3);D.tby[L]=+ds[tbk];if(L===D.lv&&D.tm>D.tby[L])D.tm=D.tby[L];soft();return}
 if(ds.wt){D.tm=+ds.wt;soft();return}
 if(ds.wwk){D.weeks=+ds.wwk;soft();return}
-if(ds.wws){var q=ds.wws.split("|"),key=q[0],cur=D.wby[key]||D.weeks,nv=Math.max(4,Math.min(16,cur+(+q[1])));D.wby[key]=nv;var vb=o.querySelector('[data-wwv="'+key+'"]'),cell=o.querySelector('[data-wwc="'+key+'"]');if(vb){vb.textContent=nv;vb.classList.remove("bump");void vb.offsetWidth;vb.classList.add("bump")}if(cell)cell.classList.toggle("set",nv!==D.weeks);return}
-if(ds.wdl){D.dLv=+ds.wdl;soft();return}
-if(ds.wsl){D.subLv=+ds.wsl;soft();var ni=o.querySelector("#wNew");if(ni)try{ni.focus({preventScroll:true})}catch(x){}return}
-if(ds.wcp){D.subsBy[D.subLv]=subsOf(+ds.wcp).slice();soft();toast("Copied Year "+ds.wcp+"'s subjects");return}
-if(ds.wrm){var i=+ds.wrm,ch=b.closest(".wsub");ch.classList.add("gone");setTimeout(function(){subsOf(D.subLv).splice(i,1);soft()},200);return}
-if(b.id==="wAdd"){var inp=o.querySelector("#wNew"),v=inp.value.trim();if(!v){inp.focus();return}var L2=subsOf(D.subLv);if(L2.some(function(x){return x.toLowerCase()===v.toLowerCase()})){shake(inp);return}L2.push(v);soft();var n2=o.querySelector("#wNew");if(n2){n2.value="";n2.focus()}return}
+if(ds.wws){var q=ds.wws.split("|"),key=q[0],kl=key.split("-"),tl=kl[0]==="*"?D.lv:+kl[0],tk=+kl[1],cur=wk(tl,tk),nv=Math.max(4,Math.min(16,cur+(+q[1])));if(nv===D.weeks&&kl[0]==="*")delete D.wby[key];else D.wby[key]=nv;
+var vb=o.querySelector('[data-wwv="'+key+'"]'),cell=o.querySelector('[data-wwc="'+key+'"]');if(vb){vb.textContent=nv;vb.classList.remove("bump");void vb.offsetWidth;vb.classList.add("bump")}if(cell){cell.classList.toggle("diff",nv!==D.weeks);var card=cell.closest(".wterm2"),inp=card&&card.querySelector("[data-wts]"),tr=card&&card.querySelector(".wtr");if(tr&&inp)tr.innerHTML=dateRowTxt(inp.value,dateGroups()?D.fy:D.lv,tk)}
+var pv0=o.querySelector("#wDPrev");if(pv0)pv0.innerHTML=datePrev();fix();recapUp();return}
+if(ds.wcp){D.subsBy[D.fy]=subsOf(+ds.wcp).slice();soft();toast("Copied Year "+ds.wcp+"'s subjects");return}
+if(ds.wrm){var i=+ds.wrm,ch=b.closest(".wsub");ch.classList.add("gone");setTimeout(function(){subsOf(D.fy).splice(i,1);soft()},200);return}
+if(b.id==="wAdd"){var inp=o.querySelector("#wNew"),v=inp.value.trim();if(!v){inp.focus();return}var L2=subsOf(D.fy);if(L2.some(function(x){return x.toLowerCase()===v.toLowerCase()})){shake(inp);return}L2.push(v);soft();var n2=o.querySelector("#wNew");if(n2){n2.value="";n2.focus()}return}
 if(ds.prm){var r=b.closest(".wper");D.periods.splice(+ds.prm,1);if(r){r.classList.add("gone");setTimeout(function(){repaintPers()},180)}else repaintPers();return}
 if(b.id==="wAddP"||b.id==="wAddB"){var last=D.periods[D.periods.length-1],st=last&&last.end?last.end:"09:00",ln=b.id==="wAddB"?20:60,np=D.periods.filter(function(x){return!isBrk(x.name)}).length+1;D.periods.push({name:b.id==="wAddB"?(D.periods.some(function(x){return/recess/i.test(x.name)})?(D.periods.some(function(x){return/lunch/i.test(x.name)})?"Break":"Lunch"):"Recess"):"Period "+np,start:st,end:f2(Math.min(23*60+59,tmin(st)+ln))});
 var box=o.querySelector("#wPers");if(box){box.insertAdjacentHTML("beforeend",perRow(D.periods[D.periods.length-1],D.periods.length-1));var nr=box.lastElementChild;nr.classList.add("new");box.scrollTop=box.scrollHeight;var ni2=nr.querySelector("[data-pn]");ni2.focus();ni2.select()}perN();return}
 if(ds.wth){D.theme=ds.wth;D.glass=null;D.gstyle=null;lookPreview();o.querySelectorAll(".wth").forEach(function(x){x.classList.toggle("on",x===b)});soft();return}
 if(ds.wgl){D.glass=+ds.wgl;D.gstyle=D.glass===35?"frosted":"liquid";lookPreview();soft();return}
-if(ds.wlen){D.len=+ds.wlen;pressSeg(b);studyN();return}
-if(ds.wgap){D.gap=+ds.wgap;pressSeg(b);studyN();return}});
+if(ds.wlen){D.len=+ds.wlen;pressSeg(b);studyN();recapUp();return}
+if(ds.wgap){D.gap=+ds.wgap;pressSeg(b);studyN();recapUp();return}});
 function pressSeg(b){b.parentNode.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)})}
-function repaintPers(){var box=o.querySelector("#wPers");if(!box)return;var st=box.scrollTop;box.innerHTML=D.periods.map(perRow).join("");box.scrollTop=st;perN()}
+function repaintPers(){var box=o.querySelector("#wPers");if(!box)return;var st=box.scrollTop;box.innerHTML=D.periods.map(perRow).join("");box.scrollTop=st;perN();recapUp()}
 function perN(){var n=o.querySelector("#wPerN");if(n){n.textContent=perCount();n.classList.toggle("bad",goodPeriods().length!==D.periods.length)}}
 function studyN(){var s1=o.querySelector("#wSlots"),s2=o.querySelector("#wSlotN");if(s1)s1.innerHTML=slotsHtml();if(s2)s2.textContent=slotsCount()}
 o.addEventListener("change",function(e){var t=e.target;
-if(t.id==="wDiff"){read();D.diff=t.checked;if(D.diff)sorted().forEach(function(y){if(!D.tby[y])D.tby[y]=D.nterms});soft();return}
-if(t.id==="wWD"){read();D.wdiff=t.checked;soft();return}
-if(t.id==="wAB"){D.ab=t.checked;var s=o.querySelector("#wABSub");if(s)s.textContent=D.ab?'Weeks are labelled 1A, 2B, 3A, 4B…':'Weeks are numbered 1, 2, 3, 4…';return}
-if(t.id==="wShow"){D.showSchool=t.checked;var pb=o.querySelector("#wPerBox"),s2=o.querySelector("#wShowSub");if(pb)pb.hidden=!t.checked;if(s2)s2.textContent=t.checked?'Turn off if you only want to plan study after school':'Only your study times will be on the timetable';return}
-if(t.matches("[data-wts]")){var dl=dateGroups()?(D.dLv||D.lv):D.lv;setDate(dl,+t.dataset.wts,t.value);var r=t.closest(".wterm").querySelector(".wtr");if(r)r.innerHTML=dateRowTxt(t.value,dl,+t.dataset.wts);var pv=o.querySelector("#wDPrev");if(pv)pv.innerHTML=datePrev();var ft=o.querySelector(".wfoot");if(ft)ft.innerHTML=foot();return}});
+if(t.id==="wDiff"){read();D.diff=t.checked;if(D.diff)sorted().forEach(function(y){if(!D.tby[y])D.tby[y]=D.nterms});else{D.nterms=nt(D.lv)}soft();return}
+if(t.id==="wAB"){D.ab=t.checked;var s=o.querySelector("#wABSub");if(s)s.textContent=D.ab?'Weeks are labelled 1A, 2B, 3A, 4B…':'Weeks are numbered 1, 2, 3, 4…';recapUp();return}
+if(t.id==="wShow"){D.showSchool=t.checked;setTimeout(recapUp,0);var pb=o.querySelector("#wPerBox"),s2=o.querySelector("#wShowSub");if(pb)pb.hidden=!t.checked;if(s2)s2.textContent=t.checked?'Turn off if you only want to plan study after school':'Only your study times will be on the timetable';return}
+if(t.matches("[data-wts]")){var dl=dateGroups()?D.fy:D.lv;setDate(dl,+t.dataset.wts,t.value);var cd=t.closest(".wterm2");if(cd)cd.classList.toggle("set",!!t.value);var yb=o.querySelector(".wybar");if(yb)yb.outerHTML=ybar("dates");recapUp();var r=cd&&cd.querySelector(".wtr");if(r)r.innerHTML=dateRowTxt(t.value,dl,+t.dataset.wts);var pv=o.querySelector("#wDPrev");if(pv)pv.innerHTML=datePrev();var ft=o.querySelector(".wfoot");if(ft)ft.innerHTML=foot();return}});
 o.addEventListener("input",function(e){var t=e.target;
-if(t.matches("[data-pn],[data-ps],[data-pe]")){read();var r=t.closest(".wper"),i=+r.dataset.row;r.classList.toggle("brk",isBrk(D.periods[i].name));r.classList.toggle("bad",!okRow(D.periods[i]));perN();return}
-if(t.id==="wFrom"||t.id==="wTo"){if(t.value){if(t.id==="wFrom")D.from=t.value;else D.to=t.value;studyN()}return}});
+if(t.matches("[data-pn],[data-ps],[data-pe]")){read();var r=t.closest(".wper"),i=+r.dataset.row;r.classList.toggle("brk",isBrk(D.periods[i].name));r.classList.toggle("bad",!okRow(D.periods[i]));perN();recapUp();return}
+if(t.id==="wFrom"||t.id==="wTo"){if(t.value){if(t.id==="wFrom")D.from=t.value;else D.to=t.value;studyN();recapUp()}return}});
 o.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.id==="wNew"){e.preventDefault();o.querySelector("#wAdd").click()}else if(e.key==="Enter"&&e.target.tagName==="INPUT"&&e.target.type!=="checkbox"&&!e.target.matches("[data-pn],[data-ps],[data-pe],[data-wts],#wFrom,#wTo")){e.preventDefault();o.querySelector("#wNext").click()}});
 paint()}
 
