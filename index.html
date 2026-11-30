@@ -1838,8 +1838,8 @@ body:has(.focusw) .toast{bottom:92px}
 .arr,.arr2{display:inline-block;transition:transform .25s var(--spring)}
 :is(button,a):hover>.arr{transform:translateX(3px)}
 :is(button,a):hover>.arr2{transform:translate(2px,-2px)}
-:is(.rx,.xc,[data-mclose].x,.btn.ghost[aria-label^="Delete"],.btn.ghost[aria-label^="Remove"]){transition:transform .3s var(--spring),background .15s,color .15s}
-:is(.rx,.xc,.btn.ghost[aria-label^="Delete"],.btn.ghost[aria-label^="Remove"]):hover{transform:rotate(90deg)}
+:is(button.rx,button.xc,button.btn.ghost[aria-label^="Delete"],button.btn.ghost[aria-label^="Remove"]){transition:transform .3s var(--spring),background .15s,color .15s}
+:is(button.rx,button.xc,button.btn.ghost[aria-label^="Delete"],button.btn.ghost[aria-label^="Remove"]):not(.sheet .slot .x):hover{transform:rotate(90deg)}
 .setup .wbar i{animation:nxBar 1s var(--out) .2s both;transform-origin:left}
 .gxrow .gxmc{animation:nxChip .35s var(--spring) both;animation-delay:calc(var(--i,0)*30ms + .1s)}
 .empty{animation:nxFade .5s var(--out) both}
