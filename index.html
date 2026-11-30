@@ -1674,6 +1674,14 @@ table.sheet tbody td:nth-child(n+7):not(.tcol):not(.has){background-image:linear
 .agempty2{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:28px 10px}
 .agempty2 b{font-size:18px}.agempty2 span{color:var(--mute);max-width:46ch}
 @media(max-width:700px){.gxfgrid{grid-template-columns:1fr}}
+
+/* ---- busy / unavailable: one signature red in every theme ---- */
+:root{--busy:#D63A35}html[data-dark]{--busy:#FF6A60}
+html body .sheet td.un,html body .sheet td.ur{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--busy) 22%,var(--paper)) 0 7px,color-mix(in srgb,var(--busy) 8%,var(--paper)) 7px 14px)!important}
+html body .sheet td.un .slot,html body .sheet td.ur .slot{background:color-mix(in srgb,var(--busy) 16%,var(--paper))!important;border:1px solid color-mix(in srgb,var(--busy) 40%,transparent)!important;border-left:4px solid var(--busy)!important;color:color-mix(in srgb,var(--busy) 82%,#000)!important;font-weight:700;font-style:italic;letter-spacing:.01em}
+html[data-dark] body .sheet td.un,html[data-dark] body .sheet td.ur{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--busy) 32%,transparent) 0 7px,color-mix(in srgb,var(--busy) 12%,transparent) 7px 14px)!important}
+html[data-dark] body .sheet td.un .slot,html[data-dark] body .sheet td.ur .slot{background:color-mix(in srgb,var(--busy) 26%,var(--paper))!important;color:color-mix(in srgb,var(--busy) 45%,#fff)!important}
+.legend span:nth-child(5) i{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--busy) 35%,var(--paper)) 0 3px,color-mix(in srgb,var(--busy) 12%,var(--paper)) 3px 6px)!important;border-color:var(--busy)!important}
 /* ---- dashboard v3 ---- */
 .dgsubs{margin-top:14px;border:1px solid var(--line);border-radius:20px;background:var(--paper);padding:8px;animation:dxIn .35s var(--out)}
 .dgrow{display:grid;grid-template-columns:minmax(150px,1.1fr) minmax(120px,2fr) 64px;grid-template-rows:auto auto;column-gap:16px;align-items:center;width:100%;text-align:left;background:none;border:0;border-radius:14px;padding:11px 14px;font:inherit;color:var(--ink);cursor:pointer;animation:popIn .35s var(--spring) both;animation-delay:calc(var(--i)*35ms);transition:background .15s}
