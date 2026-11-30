@@ -7,10 +7,6 @@
 <p align="center"><b>Practice that adds up.</b><br>
 A study planner for high school students: your timetable, tasks, exams and grades in one place.</p>
 
-<p align="center">
-  <a href="https://YOUR-USERNAME.github.io/meletra/"><b>Open Meletra →</b></a>
-</p>
-
 ---
 
 Meletra takes its name from *Melete*, the Greek Muse of study and practice. It's built to be set up once for **your** school (your years, terms, subjects and bell times) and then opened every day to see what's on.
