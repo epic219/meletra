@@ -17,8 +17,6 @@ Meletra takes its name from *Melete*, the Greek Muse of study and practice. It's
 
 It installs like a normal app on iPhone, iPad, Android, Mac and Windows, works offline, and keeps everything on your own device.
 
-![The Meletra dashboard](screenshots/dashboard.png)
-
 ## Contents
 
 - [Getting started](#getting-started)
